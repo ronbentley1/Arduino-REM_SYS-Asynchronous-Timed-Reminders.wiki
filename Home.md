@@ -5,7 +5,7 @@ create_ET_reminder
 
 purpose: to create an elapsed time reminder that will generate an alert:
 
-    * at the given **elapsed time(s)** and
+* at the given **elapsed time(s)** and
     * with the given frequency (if given)
     * for the given duration (if given)
 
