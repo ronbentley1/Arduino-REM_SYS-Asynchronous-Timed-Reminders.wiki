@@ -1,7 +1,7 @@
 
 # **Principal functions:**
 
-create_ET_reminder
+## create_ET_reminder
 
 purpose: to create an elapsed time reminder that will generate an alert:
 
@@ -10,7 +10,7 @@ purpose: to create an elapsed time reminder that will generate an alert:
 * for the given duration (if given)
 
 
-create_RT_reminder
+## create_RT_reminder
 
 purpose: to create a real time reminder that will generate an alert:
 
