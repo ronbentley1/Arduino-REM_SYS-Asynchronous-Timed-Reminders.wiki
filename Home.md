@@ -3,7 +3,7 @@
 REM_SYS can provide very flexible and powerful features in cases where an application design requires multiple timing prompts of an elapsed and/or real-time nature.  Both types of reminder alerting are supported and these can be programmatically defined and controlled.  To illustrate REM_SYS's capabilities consider the following design requirements:
 
 _**Example:**_
-_It is necessary to monitor and respond, as necessary, to eight sensor inputs, with each requiring different sensor input frequencies, some every 1/100 seconds, seconds, minutes, hours, etc._
+_It is required to monitor and respond, as necessary, to eight sensor inputs, with each requiring different sensor input frequencies, some every 1/100 seconds, seconds, minutes, hours, etc._
 _That is, to design a multi-plexed solution for the eight sensors._
 _In addition, output is to be generated to an external system to provide the status of of each of the eight sensors, this being at the top of each hour (ie hh:00:00) and every hour._
 
