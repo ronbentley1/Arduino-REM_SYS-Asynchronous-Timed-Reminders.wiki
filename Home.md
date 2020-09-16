@@ -3,13 +3,13 @@
 REM_SYS can provide very flexible and powerful features in cases where an application design requires multiple timing prompts of an elapsed and/or real-time nature.  Both types of reminder alerting are supported and these can be programmatically defined and controlled.  To illustrate REM_SYS's capabilities consider the following design requirements:
 
 _**Example:**_
-It is required to monitor and respond, as necessary, to eight sensor inputs, with each requiring different sensor input frequencies, specifically:
+It is required to monitor and respond, as necessary, to eight sensor inputs, with each requiring different sensor input sampling frequencies, specifically:
 
 
 * 2 x 1/100 second sampling
 * 1 x 1/2 second sampling
-* 3 x 5 second sampling
-* 2 x 2 minute sampling
+* 2 x 5 second sampling
+* 1 x 2 minute sampling
 * 1 x 15 minute 30 seconds sampling
 * 1 x 30 minute sampling
 
