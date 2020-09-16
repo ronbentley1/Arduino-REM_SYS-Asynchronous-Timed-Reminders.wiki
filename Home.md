@@ -6,14 +6,14 @@ _**Example:**_
 _It is required to monitor and respond, as necessary, to eight sensor inputs, with each requiring different sensor input frequencies, specifically:
 
 
-* 2 x 1/100 second sampling
-* 1 x 1/2 second sampling
-* 3 x 5 second sampling
-* 2 x 2 minute sampling
-* 1 x 15 minute 30 seconds sampling
-* 1 x 30 minute sampling
+_* 2 x 1/100 second sampling_
+_* 1 x 1/2 second sampling_
+_* 3 x 5 second sampling_
+_* 2 x 2 minute sampling_
+_* 1 x 15 minute 30 seconds sampling_
+_* 1 x 30 minute sampling_
 
-_That is, to design a multi-plexed solution for the eight sensors._
+_That is, to design a multiplexed solution for the eight sensors._
 _In addition, output is to be generated to an external system to provide the status of of each of the eight sensors, this being at the top of each hour (ie hh:00:00) and every hour._
 
 Designing a solution to meet this requirement would be non-trivial if a standard approach was to be applied.  However, the REM_SYS framework makes much of the solution very straight forward - each of the sensors would be associated wit an elapsed time reminder (ETR) and the requirement for the transmission of sensor data on the hour, and every hour, with a real-time reminder (RTR).  
